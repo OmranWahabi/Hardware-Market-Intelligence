@@ -1,4 +1,4 @@
-# 🚀 PredictPC: Intelligent Hardware Price Forecasting
+# Hardware Market Intelligence
 
 <!-- Badges Area -->
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
@@ -10,12 +10,12 @@
 
 ---
 
-## 🧐 The Challenge
+## The Challenge
 Building a PC is an investment. Prices for components like the **RTX 4060** or **Ryzen 7** can fluctuate wildly due to supply chain issues, crypto-mining demand, or seasonal sales. Enthusiasts often overpay by buying at the local peak.
 
 **The Solution?** An intelligent agent that monitors the market 24/7 and answers the question: *"Should I buy now or wait?"*
 
-## 🏗️ Technical Architecture
+## Technical Architecture
 
 The system is built on a modular ETL and inference pipeline:
 
@@ -45,7 +45,7 @@ graph LR
     *   Uses **Plotly** for interactive, zoomable time-series charts.
     *   Dynamic filtering by component category (GPU/CPU).
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 predictpc/
@@ -60,7 +60,7 @@ predictpc/
 └── requirements.txt       # Python dependencies
 ```
 
-## 📦 Features
+## Features
 *   **Real-time Intelligence**: Updates prices on-demand.
 *   **Dual-Model Forecasting**: Combines statistical and ML approaches for robust predictions.
 *   **Smart Catalog**: Pre-configured tracking for top-tier hardware (RTX 30/40 series, Ryzen 5/7/9, Intel Core i5/i7).
@@ -103,7 +103,7 @@ predictpc/
     streamlit run src/dashboard/app.py
     ```
 
-## 🚀 Roadmap / Future Improvements
+## Roadmap / Future Improvements
 - [ ] **Sentiment Analysis**: Scrape Reddit/Twitter to gauge demand sentiment affecting prices.
 - [ ] **Multi-Retailer Support**: Expand beyond Amazon (Newegg, PCComponentes).
 - [ ] **Alert System**: Email/Discord notifications when price drops below predicted threshold.
