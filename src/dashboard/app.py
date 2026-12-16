@@ -28,7 +28,7 @@ engine = get_engine(cfg.database_path)
 # GLOBAL PAGE STYLE
 # -------------------------------------------------------------------------
 st.set_page_config(
-    page_title="PredictPC · Price Intelligence",
+    page_title="Hardware Market Intelligence",
     page_icon="💻",
     layout="wide",
 )
@@ -589,7 +589,7 @@ def main() -> None:
                         <span class="pill-dot"></span>
                         <span>PROPHET · GRADIENT BOOSTING</span>
                     </div>
-                    <h1 style="margin-top:0.5rem;margin-bottom:0.25rem;">PredictPC · Price Intelligence</h1>
+                    <h1 style="margin-top:0.5rem;margin-bottom:0.25rem;">Hardware Market Intelligence</h1>
                     <p class="muted" style="max-width:540px;">
                         Interactive dashboard to analyze price history and generate forecasts
                         with Prophet and Gradient Boosting models on hardware products.
