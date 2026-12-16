@@ -1,4 +1,5 @@
-﻿import os
+from pathlib import Path
+import os
 from dataclasses import dataclass, field
 from typing import Dict, List
 
@@ -11,7 +12,7 @@ class PredictPCConfig:
     """Central configuration for PredictPC."""
 
     keepa_api_key: str = os.getenv("KEEPA_API_KEY", "")
-    database_path: str = os.getenv("DATABASE_PATH", "data/predictpc.db")
+    database_path: str = os.getenv("DATABASE_PATH", str(Path(__file__).resolve().parents[1] / "data" / "predictpc.db"))
     default_forecast_horizon: int = int(os.getenv("FORECAST_HORIZON", 7))
     minimum_history_days: int = int(os.getenv("MIN_HISTORY_DAYS", 60))
     product_catalog: Dict[str, List[str]] = field(
