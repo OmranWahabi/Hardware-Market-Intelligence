@@ -110,5 +110,4 @@ predictpc/
 - [ ] **Dockerization**: Containerize the app for easier deployment.
 
 ---
-*Created by [Mikel Ballay] - Machine Learning Engineer*
-*Connect with me on [LinkedIn](#) | check out my [Portfolio](#)*
+
